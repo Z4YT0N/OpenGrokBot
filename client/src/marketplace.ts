@@ -32,4 +32,9 @@ export const MARKETPLACE: MarketplaceItem[] = [
   { id: 'context7', name: 'Context7', category: 'Developer', icon: '📚', description: 'Up-to-date library and framework documentation for coding.', def: npx('@upstash/context7-mcp@latest') },
   { id: 'vercel', name: 'Vercel', category: 'Developer', icon: '▲', description: 'Deployments, projects and logs on Vercel.', def: { type: 'http', url: 'https://mcp.vercel.com' } },
   { id: 'chrome', name: 'Chrome DevTools', category: 'Developer', icon: '🧪', description: 'Inspect pages, console, network and performance in Chrome.', def: npx('chrome-devtools-mcp@latest') },
+  { id: 'linear', name: 'Linear', category: 'Productivity', icon: '◇', description: 'Issues, projects and comments in Linear. Sign in when it connects.', def: { type: 'http', url: 'https://mcp.linear.app/mcp' } },
+  { id: 'sentry', name: 'Sentry', category: 'Developer', icon: '🚨', description: 'Search errors and issues in Sentry. Sign in when it connects.', def: { type: 'http', url: 'https://mcp.sentry.dev/mcp' } },
+  { id: 'stripe', name: 'Stripe', category: 'Developer', icon: '💳', description: 'Customers, payments and subscriptions in Stripe. Sign in when it connects.', def: { type: 'http', url: 'https://mcp.stripe.com' } },
+  { id: 'cloudflare', name: 'Cloudflare', category: 'Developer', icon: '☁️', description: 'DNS, Workers and the rest of a Cloudflare account. Sign in when it connects.', def: { type: 'http', url: 'https://mcp.cloudflare.com/mcp' } },
+  { id: 'todoist', name: 'Todoist', category: 'Productivity', icon: '✅', description: 'Tasks and projects in Todoist. Sign in when it connects.', def: { type: 'http', url: 'https://ai.todoist.net/mcp' } },
 ]
