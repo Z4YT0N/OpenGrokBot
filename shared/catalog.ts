@@ -20,7 +20,7 @@ export const PROVIDER_KINDS: { id: ProviderKind; label: string; hint: string }[]
   { id: 'claude', label: 'Claude Code', hint: 'Anthropic. Uses your Claude subscription login, or an API key if you add one. Full tools + MCP.' },
   { id: 'codex', label: 'Codex CLI', hint: 'OpenAI. Uses your ChatGPT / Codex subscription login (`codex login`). Full coding tools.' },
   { id: 'gemini', label: 'Gemini CLI', hint: 'Google. Signs in with your Google account, the same one Antigravity uses. Full coding tools.' },
-  { id: 'openai', label: 'API (OpenAI-compatible)', hint: 'Any chat API: Kimi, OpenRouter, DeepSeek, Groq, xAI Grok, Ollama… Chat plus built-in file/shell tools.' },
+  { id: 'openai', label: 'API (OpenAI-compatible)', hint: 'Any chat API: Kimi, OpenRouter, DeepSeek, Groq, xAI Grok, Together, Fireworks, Perplexity, Zhipu, Qwen, Ollama… Chat plus built-in file/shell tools.' },
 ]
 
 /** Built-in defaults that always exist in team.providers. */
@@ -40,6 +40,11 @@ export const API_PRESETS: { id: string; label: string; baseUrl: string; models: 
   { id: 'openai', label: 'OpenAI API', baseUrl: 'https://api.openai.com/v1', models: ['gpt-5', 'gpt-5-mini', 'gpt-4.1'], keyHint: 'platform.openai.com' },
   { id: 'mistral', label: 'Mistral', baseUrl: 'https://api.mistral.ai/v1', models: ['mistral-large-latest', 'codestral-latest'], keyHint: 'console.mistral.ai' },
   { id: 'ollama', label: 'Ollama (local)', baseUrl: 'http://127.0.0.1:11434/v1', models: ['qwen3:32b', 'llama3.3', 'deepseek-r1:32b'], keyHint: 'No key needed (type anything)' },
+  { id: 'together', label: 'Together', baseUrl: 'https://api.together.ai/v1', models: ['MiniMaxAI/MiniMax-M3.1-Flash'], keyHint: 'api.together.ai' },
+  { id: 'fireworks', label: 'Fireworks', baseUrl: 'https://api.fireworks.ai/inference/v1', models: ['accounts/fireworks/models/llama-v3p3-70b-instruct'], keyHint: 'fireworks.ai/account/api-keys' },
+  { id: 'perplexity', label: 'Perplexity', baseUrl: 'https://api.perplexity.ai', models: ['sonar', 'sonar-pro'], keyHint: 'perplexity.ai/settings/api' },
+  { id: 'zhipu', label: 'Zhipu GLM', baseUrl: 'https://open.bigmodel.cn/api/paas/v4', models: ['glm-4-plus', 'glm-4-flash'], keyHint: 'open.bigmodel.cn' },
+  { id: 'qwen', label: 'Qwen', baseUrl: 'https://dashscope-intl.aliyuncs.com/compatible-mode/v1', models: ['qwen-plus', 'qwen-turbo'], keyHint: 'International keys. A mainland key uses dashscope.aliyuncs.com/compatible-mode/v1' },
 ]
 
 export const EFFORTS: { id: Effort; label: string }[] = [
