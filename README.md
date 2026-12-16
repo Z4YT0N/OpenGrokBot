@@ -30,7 +30,7 @@ OMAR:   > Write frontend/lumen-notes-hero.html   > Bash screenshot desktop + mob
 | Where it runs | Cursor's cloud "computer" | Your machine. Nothing leaves it except calls to the provider you chose |
 | Employees talk to each other | ✅ | ✅ Mentions, rounds, muting, "mentions only" mode |
 | Real tools | ✅ | ✅ Read/edit files, run commands, web search, subagents, MCP servers |
-| Plugins / MCP | Marketplace | Marketplace of MCP servers (GitHub, Playwright, Postgres, Supabase, Slack, Notion, Context7, Vercel…) + custom |
+| Plugins / MCP | Marketplace | Marketplace of MCP servers (GitHub, Playwright, Postgres, Supabase, Slack, Notion, Context7, Vercel, Linear, Sentry, Stripe, Cloudflare, Todoist…) + custom |
 | Usage & limits | Plan usage only | Tokens and cost per message, per employee, per conversation, per model; Claude limit windows |
 | Approvals & auto-review | ✅ | ✅ Allow once / Always allow / Deny cards, rules by tool and input |
 | Routines (schedule + webhook triggers) | ✅ | ✅ cron presets + `POST /api/hooks/<id>` |
